@@ -1,1 +1,3 @@
-primeiros passos para aprender como usar o github actions
+primeiros passos para aprender como usar o git actions
+
+eiiii
